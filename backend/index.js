@@ -61,6 +61,6 @@ app.get("/history", async function (req, res) {
 
 const PORT = process.env.PORT || 5000;
 
-app.listen(PORT, function () {
+app.listen(PORT,"0.0.0.0", function () {
     console.log(`Server started on ${PORT}...`)
 })
